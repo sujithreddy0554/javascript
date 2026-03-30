@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <script>
+      "./app.js";
+    </script>
+  </head>
+  <body>
+    <script>
+      //1. Student Result Analyzer//
+      let marks = [];
+      let total = 0;
+
+      for (let i = 1; i <= 20; i++) {
+        let mark = parseFloat(prompt("Enter marks for student " + i + ":"));
+        marks.push(mark);
+        total += mark;
+      }
+
+      let average = total / marks.length;
+
+      let highest = marks[0];
+      let lowest = marks[0];
+
+      for (let i = 1; i < marks.length; i++) {
+        if (marks[i] > highest) {
+          highest = marks[i];
+        }
+        if (marks[i] < lowest) {
+          lowest = marks[i];
+        }
+      }
+      console.log("Average Marks = " + average);
+      console.log("Highest Marks = " + highest);
+      console.log("Lowest Marks = " + lowest);
+    </script>
+    <script>
+      //2. print a patern //
+      for (let i = 1; i <= 5; i++) {
+        let output = "";
+
+        for (let j = 1; j <= i; j++) {
+          output += j;
+        }
+
+        console.log(output);
+      }
+    </script>
+  </body>
+</html>

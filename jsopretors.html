@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <script> "./app.js"; </script>
+  </head>
+  <body>
+    <script>
+      // Ternory operators//(e)
+      //codition ? valuIfTrue: valueIfFalse;
+
+      let age = 30;
+      let result = age <= 20 ? "adult" : "minor";
+
+      console.log(result);
+
+      let score = 10;
+      let message =
+        score < 90
+          ? "adult"
+          : score < 80
+            ? "minor"
+            : score < 70
+              ? "senior"
+              : Teeneger;
+
+      console.log(message);
+    </script>
+
+    <script>
+      //java script comma operators// (f)
+      //let result=(expr 1, expr 2, expr 3)//
+
+      // example 1//
+      let a = (5, 10, 20);
+      console.log(a);
+
+      // example 2//
+      let x = 7;
+      x = (x++, x + 7);
+      console.log(x);
+    </script>
+    <script>
+      //Unary operators//(g)
+
+      //1.unary plus(+) operator//
+      let y = 15;
+      let z = "true";
+      let k = "Hello";
+      console.log(+y);
+      console.log(+z);
+      console.log(+k);
+      //2. unary(-) operator//
+      let s = 15;
+      let u = true;
+      console.log(-s);
+      console.log(-u);
+      //3. unary increment(++)operatot//
+      let m = 10;
+      let f = false;
+      console.log(++m);
+      console.log(++f);
+      //4.unary decrement(--)operator//
+      let w = 40;
+      let l = true;
+      console.log(--w);
+      console.log(--l);
+      //5.Logical NOT (!)OPerator//
+      let isSubmit = false;
+      console.log(!isSubmit);
+      //6.type of operator//
+      let num = 10;
+      console.log(typeof 10);
+      let Name = "sujith";
+      console.log(typeof Name);
+      let isLogedin = true;
+      console.log(typeof isLogedin);
+      let o;
+      console.log(typeof o);
+      let arr = [1, 2, 3];
+       console.log(typeof arr);
+      function test() {}
+      console.log(typeof test);
+      let sym = Symbol("test");
+      console.log(typeof sym);
+      let h = 100000n;
+      console.log(typeof h);
+    </script>
+    <script>
+      //delete operator//(h)
+      let person = { name: "sujith", age: 24 };
+      console.log(person);
+      delete person.age;
+      console.log(person);
+    </script>
+    <script>
+      //void operator//(i)
+      let j = 10;
+      let sujith = void (j + 10);
+      console.log("j:", j);
+      console.log("sujith:", sujith);
+    </script>
+    <script>
+      // Comparison operators//(j)
+      let q = 10;
+      let v = 5;
+
+      console.log(q < v);
+      console.log(q > v);
+      console.log(q == 10);
+      console.log(q != v);
+      console.log(q === v);
+    </script>
+    <script>
+      //Bigint operaters//(k)
+      let p = 123456789n;
+      let r = 987654321n;
+      console.log(p + r);
+
+    </script>
+    
+    <script>
+      //String operators//(h)
+      //a.concatenate operatot//
+      let firstName = "Sujith";
+      let lastName = "Reddy";
+
+      let fullName = firstName + " " + lastName;
+      console.log(fullName);
+      //b. concatinate assignment operator//
+      let text = "Hello";
+       text += " World";
+       
+       console.log(text);
+    </script>
+    <script>
+        // chaining operators//
+        
+    </script>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <script>
+      "./app.js";
+    </script>
+  </head>
+  <body>
+    <script>
+      // Array// by using 18 methods
+      let inventory = ["apple", ["orange", "peach"], "banana", "kiwi", "mango"];
+      //1// length
+      console.log(inventory.length);
+      //2// string()
+      console.log(inventory.toString());
+      //3// join()
+      console.log(inventory.join("|"));
+      //4// delete operator
+      delete inventory[2];
+      console.log(inventory);
+      //5// concat()
+      let newItems = ["grapes", "waters milon"];
+      console.log(inventory.concat(newItems));
+      //6// flat()
+      console.log(inventory.flat());
+      //7// push()adds to end
+      inventory.push("grapes");
+      console.log(inventory);
+      //8// unshift() adds to bigining
+      inventory.unshift("pineapple");
+      console.log(inventory);
+      //9// pop() removes last item
+      inventory.pop();
+      console.log(inventory);
+      //10// shift() removes first item
+      inventory.shift();
+      console.log(inventory);
+      //13// some()
+      let hasBanana = inventory.some((item) => item === "banana");
+      console.log(hasBanana);
+      //14// map() returns the items
+      let trimmed = inventory.map((item) => {
+        if (typeof item === "string") return item.trim();
+        return item;
+      });
+      console.log(trimmed);
+      //15// filter()
+      let fruitsWithA = inventory.filter(
+        (item) => typeof item === "string" && item.includes("a"),
+      );
+      console.log(fruitsWithA);
+      //16// reduce()
+      let count = inventory.reduce((acc, item) => {
+        return typeof item === "string" ? acc + 1 : acc;
+      }, 0);
+
+      console.log(count);
+      //17// reverse()
+      inventory.reverse();
+      console.log(inventory);
+      //18// values()
+      let iterator = inventory.values();
+
+      for (let value of iterator) {
+        console.log(value);
+      }
+    </script>
+  </body>
+</html>

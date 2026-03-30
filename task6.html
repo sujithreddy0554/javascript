@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <script>
+      "./app.js";
+    </script>
+  </head>
+  <body>
+    <script>
+      //1. Java script String operations//
+      // finding the length of a string//
+      let name = "Sujith Reddy !";
+      let lengthofstring = name.length;
+
+      console.log(lengthofstring);
+    </script>
+    <script>
+      // String concatenation//
+      let firstname = "sujith";
+      let lastname = "Reddy";
+      let age = 24;
+
+      let text = `My Name is ${firstname} ${lastname} i am ${24} years age`;
+
+      console.log(text);
+    </script>
+    <script>
+      // Escape charecters//
+      let Name = "S\nu\nj\ni\nt\nh";
+      console.log(Name);
+    </script>
+    <script>
+      //Breaking Long string//
+      let para = `Hi i am Sujith,
+i completed graduation on 2024,
+in nellore distic.`;
+
+      console.log(para);
+    </script>
+    <script>
+      //Find substring of a string//
+      let Text = "Sujith Reddy";
+      let result = Text.substring(4, 10);
+
+      console.log(result);
+    </script>
+    <script>
+      //Convert string to Uppercase & Lowercase//
+      let texT = "Sujith Reddy";
+      let resulT = texT.toUpperCase();
+
+      console.log(resulT);
+
+      let teXt = "Sujith Reddy";
+      let resuLt = teXt.toLowerCase();
+
+      console.log(resuLt);
+    </script>
+    <script>
+      // String search in Java script//
+      let namE = "sujith Reddy";
+
+      let reSult = namE.indexOf("Reddy");
+      console.log(reSult);
+    </script>
+    <script>
+      // String Replace in Java script//
+      let naMe = "Sujith Reddy";
+      let Result = naMe.replace("Reddy", "Vennapusa");
+
+      console.log(Result);
+    </script>
+    <script>
+      // Trimming whitespace from java script//
+      let Para = "  Java Script    ";
+      let rEsult = Para.trim();
+
+      console.log(rEsult);
+    </script>
+    <script>
+      // Access Charecters from string//
+      let TexT = "Sujith Reddy";
+
+      console.log(TexT.charAt(5));
+      console.log(TexT.charAt(10));
+    </script>
+    <script>
+      // String comparison in Java Script//
+      //locale compare//
+      let a = "sujith";
+      let b = "reddy";
+
+      console.log(a.localeCompare(b));
+    </script>
+    <script>
+      // Passing Javascript string as objects//
+      let str = new String("sujith");
+      console.log(typeof str);
+    </script>
+
+
+
+
+
+    <script>
+      //2. Java Script String Methods//
+      //1-> Slice method()//
+      let phone = "7730064391";
+
+      let masked = phone.slice(-5).padStart(phone.length, "*");
+
+      console.log(masked);
+      
+      let Phone="7730064391";
+      let Masked= Phone.slice(6).padEnd(Phone.length,"*");
+
+      console.log(Masked);
+    </script>
+    <script>
+        //2-> substring method()//
+        let tExt="Sujith Reddy";
+        let rEsuLt=tExt.substring(0,5);
+
+        console.log(rEsuLt);
+
+        let TEXT="SujithReddy";
+        let RESULT=TEXT.substring(4,9);
+
+        console.log(RESULT);
+    </script>
+    <script>
+        //3-> sub str()//
+        let NAme="sujith Java";
+        let ResulT=NAme.substr(5);
+
+        console.log(ResulT);
+    </script>
+    <script>
+        //4-> replace method()//
+        let A="sujith vennapusa";
+        let B=A.replace(/vennapusa/i,"venkata");
+
+        console.log(B);
+    </script>
+    <script>
+        //5-> replace all method()//
+        let C="sujith sujith sujith";
+        let D=C.replaceAll("sujith","vvsr");
+
+        console.log(D);
+    </script>
+    <script>
+        //6-> toUppercase method()//
+        let F="vennapusa";
+        let G= F.toUpperCase();
+
+        console.log(G);
+    </script>
+    <script>
+        //7-> tolowercase mrthod()//
+        let f="vennapusa"
+        let g=f.toLowerCase();
+
+        console.log(g);
+    </script>
+    <script>
+        //8-> concat method()//
+        let c="sujith";
+        let v=c.concat("","reddy","vennapusa");
+
+        console.log(v);
+    </script>
+    <script>
+        //9-> trim method()//
+        let M="web page";
+        let N=M.trim();
+
+        console.log(N);
+    </script>
+    <script>
+        //10-> trimstart()//
+        let m="   web page  ";
+        let n=m.trimStart();
+
+        console.log(n);
+    </script>
+    <script> 
+        //11-> trimEnd method()//
+        let k="   web page  ";
+        let o=k.trimEnd();
+
+        console.log(k);
+    </script>
+    <script>
+        //12-> padstart method()//
+        let y="9989512628666";
+
+        console.log(y.padStart(17,"*"));
+    </script>
+    <script>
+        //13-> padEnd method()//
+        let Y="9989512628666";
+
+        console.log(Y.padEnd(17,"*"));
+    </script>
+    <script>
+        //14-> charAt method()//
+        let l="oppty tech";
+
+        console.log(l.charAt(3));
+        console.log(l.charAt(6));
+        console.log(l.charAt(8));
+    </script>
+    <script>
+        //15-> split method()//
+        let u="sujith reddy";
+        let U=u.split("");
+
+        console.log(U);
+    </script>
+  </body>
+</html>

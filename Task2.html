@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <script>
+      "./app.js";
+    </script>
+  </head>
+  <body>
+    <script>
+      // primenumbers // For ,while,do while//
+      for (let num = 2; num <= 10; num++) {
+        let isPrime = true;
+
+        for (let i = 2; i <= num / 2; i++) {
+          if (num % i === 0) {
+            break;
+          }
+        }
+        if (isPrime) console.log(num);
+      }
+    </script>
+    <script>
+      // while//
+      let Num = 2;
+
+      while (Num <= 10) {
+        let i = 2,
+          isPrime = true;
+
+        while (i <= Num / 2) {
+          if (Num % i === 0) {
+            isPrime = false;
+            break;
+          }
+          i++;
+        }
+        if (isPrime) console.log(Num);
+        Num++;
+      }
+    </script>
+    <script>
+      // Do while//
+      let nUm = 2;
+
+      do {
+        let i = 2,
+          isPrime = true;
+        do {
+          if (nUm > 2 && nUm % i === 0) {
+            isPrime = false;
+            break;
+          }
+          i++;
+        } while (i <= nUm / 2);
+        if (isPrime) console.log(nUm);
+        nUm++;
+      } while (nUm <= 10);
+    </script>
+    <script>
+      //odd number// FOR,WHILE,DO WHILE
+      //FOR//
+      for (let i = 1; i <= 10; i++) {
+        console.log(i + (i % 2 === 0 ? "even" : "odd"));
+        i++;
+      }
+      //while//
+      let i = 1;
+
+      while (i <= 10) {
+        console.log(i + (i % 2 === 0 ? "even" : "odd"));
+        i++;
+      }
+      //Do while//
+      let I = 1;
+
+      do {
+        console.log(I + (I % 2 === 0 ? "even" : "odd"));
+        I++;
+      } while (I <= 10);
+    </script>
+    <script>
+      // Fibonacci sereis// for, while, Do while//
+      let a = 0,
+        b = 1;
+
+      for (let i = 1; i <= 10; i++) {
+        console.log(a);
+        let next = a + b;
+        a = b;
+        b = next;
+      }
+    </script>
+    <script>
+      // while//
+      let g = 0,
+        h = 1,
+        j = 1;
+
+      while (i <= 10) {
+        console.log(g);
+        let next = g + h;
+        g = h;
+        h = next;
+        i++;
+      }
+    </script>
+    <script>
+      //dowhile//
+      let l = 0,
+        m = 1,
+        n = 1;
+
+      do {
+        console.log(l);
+        let next = l + m;
+        l = m;
+        m = next;
+        i++;
+      } while (i <= 10);
+    </script>
+    <script>
+      //adition// For,while,Do while
+      let sum = 0;
+
+      for (let i = 1; i <= 10; i++) {
+        sum += i;
+      }
+
+      console.log("Sum =", sum);
+    </script>
+    <script>
+      // while//
+      let s = 1,
+        add = 0;
+
+      while (s <= 10) {
+        add += s;
+        s++;
+      }
+
+      console.log("add=", add);
+    </script>
+    <script>
+      //do while//
+      let k = 1,
+        sss = 0;
+
+      do {
+        sum += k;
+        i++;
+      } while (k <= 10);
+
+      console.log("Sum =", sum);
+    </script>
+  </body>
+</html>

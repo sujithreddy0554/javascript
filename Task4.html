@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <script>
+      "./app.js";
+    </script>
+  </head>
+  <body>
+    <script>
+      //1. Driving License //
+      for (let age = 16; age <= 25; age++) {
+        if (age >= 18) {
+          console.log("Age:", age, "Eligible for driving license");
+        } else {
+          console.log("Age:", age, "Not Eligible");
+        }
+      }
+    </script>
+    <script>
+      //2. Rain weather alert//
+      let rainfall = [30, 55, 12, 78, 45, 60, 20];
+
+      for (let i = 0; i < rainfall.length; i++) {
+        if (rainfall[i] > 50) {
+          console.log("Day", i + 1, "Heavy rain alert");
+        } else {
+          console.log("Day", i + 1, "No Rain");
+        }
+      }
+    </script>
+    <script>
+      //3. Student grading//
+      let marks = [95, 85, 67, 10, 30, 75, 88, 45, 54, 39, 99];
+
+      for (let i = 0; i < marks.length; i++) {
+        if (marks[i] >= 90) {
+          grade = "A";
+        } else if (marks[i] >= 75) {
+          grade = "B";
+        } else if (marks[i] >= 50) {
+          grade = "C";
+        } else {
+          grade = "Fail";
+        }
+        console.log("Student", i + 1, "Marks:", marks[i], "Grade:", grade);
+      }
+    </script>
+    <script>
+      //4. Temperature monitering//
+      let temperatures = [18, 22, 27, 31, 35, 29, 24, 20];
+
+      for (let i = 0; i < temperatures.length; i++) {
+        let status;
+
+        if (temperatures[i] < 20) {
+          status = "Cold";
+        } else if (temperatures[i] >= 20 && temperatures[i] <= 30) {
+          status = "Normal";
+        } else {
+          status = "Hot";
+        }
+
+        console.log(
+          "Hour",
+          i + 1,
+          "Temp:",
+          temperatures[i] + "°C",
+          "→",
+          status,
+        );
+      }
+    </script>
+    <script>
+      //5. ATM withdrawl//
+      let correctPin = 1234;
+      let attempts = 3;
+
+      for (let i = 1; i <= attempts; i++) {
+        let enteredPin = Number(prompt("Enter your PIN:"));
+
+        if (enteredPin === correctPin) {
+          console.log("Access Granted.Welcome!");
+          break;
+        } else {
+          console.log("IncorrectPIN");
+
+          if (i === attempts) {
+            console.log("Card Blocked.Too many attempts.");
+          } else {
+            console.log("Attempts left:", attempts - i);
+          }
+        }
+      }
+    </script>
+    <script>
+      //6. traffic signals//
+      for (let i = 1; i <= 5; i++) {
+        console.log("Cycle " + i);
+
+        console.log("Red → Stop");
+        console.log("Yellow → Ready");
+        console.log("Green → Go");
+
+        console.log("-------------------");
+      }
+    </script>
+    <script>
+      //7. Electricity Bill//
+      let units = [120, 250, 80, 310, 180, 90];
+
+      for (let i = 0; i < units.length; i++) {
+        let usage;
+
+        if (units[i] < 100) {
+          usage = "low Usage";
+        } else if (units[i] >= 100 && units[i] <= 300) {
+          usage = "Medium Usage";
+        } else {
+          usage = "High Usage";
+        }
+        console.log("user", i + 1, "Units:", units[i], " ", usage);
+      }
+    </script>
+    <script>
+      //8. Employee Attendence//
+      let attendance = [
+        "P",
+        "A",
+        "P",
+        "P",
+        "P",
+        "A",
+        "P",
+        "P",
+        "A",
+        "P",
+        "P",
+        "P",
+        "A",
+        "P",
+        "P",
+        "P",
+        "A",
+        "A",
+        "P",
+        "P",
+        "P",
+        "A",
+        "P",
+        "P",
+        "P",
+        "A",
+        "P",
+        "P",
+        "P",
+        "A",
+      ];
+
+      let presentCount = 0;
+      let absentCount = 0;
+
+      for (let i = 0; i < attendance.length; i++) {
+        if (attendance[i] === "P") {
+          presentCount++;
+        } else {
+          absentCount++;
+        }
+      }
+
+      console.log("Total Present Days:", presentCount);
+      console.log("Total Absent Days:", absentCount);
+    </script>
+    <script>
+      //9.Bus seat Booking//
+      for (let i = 1; i <= 10; i++) {
+        let isBooked = Math.random() < 0.5;
+
+        if (isBooked) {
+          console.log("Seat " + i + ": Booked");
+        } else {
+          console.log("Seat " + i + ": Available");
+        }
+      }
+    </script>
+    <script>
+      //10. Online Order procesing//
+
+      for (let i = 1; i <= 10; i++) {
+        console.log("procesing order #" + i);
+      }
+    </script>
+  </body>
+</html>

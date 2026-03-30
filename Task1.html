@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <script>
+      "./app.js";
+    </script>
+  </head>
+  <body>
+    <script>
+      // Task 1 coditions // loops
+      let temp = 30;
+
+      if (temp > 35) {
+        console.log("Mode: Turbo Cool (Maximum power)");
+      } else if (temp > 25) {
+        console.log("Mode: Normal Cooling");
+      } else if (temp >= 20) {
+        console.log("Mode: Fan Only");
+      } else {
+        console.log("Mode: Heating / Standby");
+      }
+    </script>
+    <script>
+      //Task 2 Switch statement//
+      let month = "December";
+
+      switch (month) {
+        case "November":
+        case "December":
+        case "January":
+        case "February":
+        case "March":
+          console.log("its winter season");
+          break;
+
+        case "July":
+        case "August":
+        case "september":
+        case "October":
+          console.log("its rainy season.");
+          break;
+
+        case "April":
+        case "May":
+        case "June":
+          console.log("its Summer Season");
+          break;
+
+        default:
+          console.log("Unknown Season");
+      }
+    </script>
+  </body>
+</html>
